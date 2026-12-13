@@ -6,9 +6,9 @@ A lightweight, static storefront for custom and corporate gifts. This repo is se
 
 The site deploys from the `main` branch with GitHub Actions. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. The workflow in `.github/workflows/pages.yml` then publishes the files at the repository root.
 
-Expected URL: <https://714hub.github.io/714-creations-site/>
+Site address after the first successful deployment: <https://714hub.github.io/714-creations-site/>
 
-Every push to `main` starts a new deployment. The workflow can also be started from the Actions tab.
+Every push to `main` starts a new deployment.
 
 ## Update the site
 
