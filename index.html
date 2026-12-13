@@ -1,126 +1,87 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#000000">
-  <meta name="description" content="Custom and corporate gifts people actually keep. Branded clothing and accessories for teams, events and personal milestones.">
-  <title>714 Creations — Gifts people actually keep</title>
-  <style>
-    :root{--pink:#d92f88;--deep:#a61e64;--blush:#fbeaf2;--ink:#141414;--grey:#5c5c5c;--white:#fff;--black:#000;--rule:#e4e4e4;--display:Arial,Helvetica,sans-serif;--body:Arial,Helvetica,sans-serif;--max:1200px}
-    *{box-sizing:border-box;margin:0;border-radius:0}html{scroll-behavior:smooth}body{font:17px/1.6 var(--body);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-underline-offset:4px}a:hover{color:var(--deep)}button{font:inherit}.wrap{width:min(var(--max),100% - 48px);margin:auto}.section{padding:96px 0}.dark{background:var(--black);color:var(--white)}.blush{background:var(--blush)}
-    h1,h2,h3,.label,.btn,.wordmark{font-family:var(--display)}h1{font-size:clamp(3rem,7vw,6.5rem);font-weight:900;line-height:.95;letter-spacing:-.06em;text-transform:uppercase;max-width:10ch}h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.04em;max-width:18ch}h3{font-size:1.2rem;line-height:1.2}.label{font-size:.78rem;letter-spacing:.17em;text-transform:uppercase;font-weight:800}.muted{color:var(--grey)}.dark .muted{color:#d3d3d3}.pink{color:var(--pink)}p{max-width:65ch}
-    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 24px;background:var(--pink);color:var(--black);border:0;text-decoration:none;text-transform:uppercase;font-size:.83rem;letter-spacing:.08em;font-weight:800;transition:background .15s,color .15s}.btn:hover{background:var(--deep);color:var(--white)}.btn.black{background:var(--black);color:var(--white)}.btn.black:hover{background:var(--pink);color:var(--black)}.skip{position:absolute;left:-9999px;top:0;background:var(--pink);padding:10px}.skip:focus{left:12px;z-index:10}
-    header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--rule)}.navrow{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}.wordmark{font-size:1.15rem;line-height:.92;font-weight:900;letter-spacing:-.05em;text-decoration:none;display:flex;align-items:center;gap:10px}.mark{display:grid;place-items:center;background:var(--pink);color:#000;width:38px;height:38px;font-size:.88rem;letter-spacing:-.06em}.wordmark small{display:block;font-size:.55rem;letter-spacing:.22em;margin-top:5px}.navlinks{display:flex;align-items:center;gap:30px;font-size:.9rem;font-weight:700}.navlinks a{text-decoration:none}.menu{display:none;border:1px solid var(--ink);background:#fff;padding:8px 12px}
-    .hero{padding:76px 0 88px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:56px}.hero-copy{display:grid;gap:26px}.hero-copy>p:not(.label){font-size:1.18rem;color:#e5e5e5;max-width:50ch}.hero-visual{position:relative;min-height:440px;background:var(--blush);display:grid;place-items:center;overflow:hidden}.hero-visual:before{content:"";position:absolute;width:360px;height:360px;background:var(--pink);border-radius:50%;left:12%;top:12%}.hero-visual:after{content:"714";position:absolute;right:5%;bottom:-9%;font-size:clamp(8rem,19vw,16rem);font-family:var(--display);font-weight:900;letter-spacing:-.1em;color:rgba(0,0,0,.06);line-height:1}
-    .gift{position:relative;z-index:1;width:min(74%,400px);aspect-ratio:1.02;background:#111;display:grid;place-items:center;box-shadow:18px 18px 0 #000}.gift-inner{width:78%;height:76%;border:1px solid rgba(255,255,255,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;gap:16px}.gift-stamp{display:grid;place-items:center;width:70px;height:70px;background:var(--pink);color:#000;font-size:1.2rem;font-weight:900;letter-spacing:-.08em}.gift-inner strong{font-size:1.45rem;line-height:1.05;text-transform:uppercase;letter-spacing:-.04em}.gift-inner span{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:#ccc}
-    .steps{display:flex;gap:12px 24px;flex-wrap:wrap;list-style:none;padding:0;font-size:.85rem;font-weight:700}.steps li:before{content:counter(list-item);display:inline-grid;place-items:center;background:var(--pink);color:#000;width:26px;height:26px;margin-right:9px;font-weight:900}
-    .occasions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}.occasion{border:1px solid var(--ink);padding:22px;min-height:150px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:background .15s}.occasion:hover{background:var(--blush);color:var(--ink)}.occasion b{font-size:1.05rem}.occasion span{color:var(--grey);font-size:.9rem}
-    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;list-style:none;padding:0;margin-top:42px}.how li{border-top:2px solid var(--ink);padding-top:18px;display:grid;gap:14px;align-content:start}.how li:before{counter-increment:item;content:"0" counter(item);font-size:2.8rem;font-weight:900;line-height:1;color:var(--deep)}.how{counter-reset:item}.how p{color:#464646}
-    .split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:72px}.split-copy{display:grid;gap:20px}.box-art{background:var(--pink);min-height:340px;display:grid;place-items:center;padding:35px}.box-art-inner{width:min(88%,390px);aspect-ratio:1.25;background:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:12px 12px 0 #000}.box-art-inner .top{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}.box-art-inner .big{font-weight:900;line-height:.92;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4rem);letter-spacing:-.07em}.box-art-inner .foot{border-top:1px solid var(--ink);padding-top:12px;font-size:.8rem}
-    .record{display:grid;background:#fff;border:1px solid var(--ink);margin-top:28px}.record-row{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-top:1px solid var(--rule)}.record-row:first-child{border-top:0}.record-row strong{font-family:var(--display)}.record-row span{font-size:.87rem;color:var(--deep);font-weight:800}
-    .year{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin:32px 0 12px}.month{display:grid;place-items:center;min-height:58px;background:#202020;color:#ddd;font-size:.78rem;font-weight:800;text-transform:uppercase}.month.reach{background:var(--pink);color:#000}.month.deliver{background:#fff;color:#000}.legend{font-size:.84rem;color:#ccc}.rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;padding:0;margin-top:24px}.rhythm li{padding:16px;border:1px solid #555;font-size:.9rem}.rhythm strong{color:#fff}
-    .cta-band{display:flex;justify-content:space-between;align-items:center;gap:32px;background:var(--pink);padding:40px}.cta-band h2{font-size:clamp(1.8rem,3.5vw,2.8rem)}.cta-band p{margin-top:8px}.cta-band .btn{flex:0 0 auto}
-    footer{background:#000;color:#fff;padding:36px 0;font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-links{display:flex;gap:20px}
-    :focus-visible{outline:3px solid var(--deep);outline-offset:3px}.dark :focus-visible{outline-color:var(--pink)}
-    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero-visual{min-height:360px}.split{gap:36px}.navlinks{gap:16px}.rhythm{grid-template-columns:1fr 1fr}}
-    @media(max-width:650px){.wrap{width:min(var(--max),100% - 32px)}.section{padding:68px 0}.navrow{min-height:68px}.navlinks a:not(.btn){display:none}.navlinks{gap:10px}.navlinks .btn{min-height:42px;padding:10px 13px;font-size:.7rem}.hero{padding:52px 0 64px}.hero-copy{gap:18px}.hero-copy>p:not(.label){font-size:1.06rem}.hero-visual{min-height:300px}.hero-visual:before{width:250px;height:250px}.gift{box-shadow:10px 10px 0 #000}.steps{display:none}.occasions{grid-template-columns:1fr 1fr}.occasion{padding:16px;min-height:135px}.how{grid-template-columns:1fr;gap:24px}.split{grid-template-columns:1fr;gap:30px}.box-art{min-height:270px;padding:24px}.year{grid-template-columns:repeat(6,1fr)}.month{min-height:46px}.rhythm{grid-template-columns:1fr}.cta-band{align-items:flex-start;flex-direction:column;padding:26px}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f6f1">
+<title>714 Creations — Gifts that stay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f6f1;--paper:#fffefa;--ink:#20201e;--muted:#77756f;--pink:#e8a5a6;--rose:#c96e76;--line:#e7e2d9;--olive:#777a61;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--max:1220px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}img{display:block;max-width:100%}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+.announce{padding:10px 18px;background:var(--ink);color:#fff;text-align:center;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.announce b{color:var(--pink);font-weight:500}
+header{position:sticky;top:0;z-index:8;background:rgba(248,246,241,.95);border-bottom:1px solid rgba(32,32,30,.08);backdrop-filter:blur(12px)}
+.nav{height:78px;display:flex;align-items:center;gap:34px}.brand{display:flex;align-items:center;gap:10px;flex:none}.mark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--pink);font:19px var(--serif);letter-spacing:-.08em}.brandname{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.tag{display:block;margin-top:5px;color:var(--muted);font-size:8px;letter-spacing:.2em;text-transform:uppercase}
+.links{display:flex;align-items:center;gap:30px;margin-left:auto;font-size:12px;color:#4e4c47}.links a:hover{color:var(--rose)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 22px;border:1px solid var(--ink);background:var(--ink);color:white;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:.2s;cursor:pointer}.btn:hover{transform:translateY(-2px);background:var(--rose);border-color:var(--rose)}.btn.alt{background:transparent;color:var(--ink)}.btn.alt:hover{background:var(--ink);color:white}.arrow{font-size:16px;line-height:0}.toggle{display:none;width:42px;height:42px;border:1px solid var(--line);background:transparent}
+.hero{position:relative;overflow:hidden;padding:62px 0 72px}.hero:before{content:"";position:absolute;right:-140px;top:20px;width:410px;height:410px;border:1px solid rgba(201,110,118,.14);border-radius:50%;pointer-events:none}.heroGrid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:56px}.eyebrow{display:flex;align-items:center;gap:11px;color:var(--rose);font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";width:30px;height:1px;background:currentColor}h1,h2,h3,p{margin-top:0}h1,h2,.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.04em}h1{max-width:650px;margin:20px 0;font-size:clamp(50px,6.4vw,82px);line-height:1.01}h1 em{color:var(--rose);font-weight:500}.copy{max-width:460px;color:#65635d;font-size:14px;line-height:1.85}.actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}.socialproof{display:flex;align-items:center;gap:12px;margin-top:34px;color:var(--muted);font-size:10px}.faces{display:flex;padding-left:4px}.face{width:26px;height:26px;margin-left:-4px;border:2px solid var(--cream);border-radius:50%;display:grid;place-items:center;background:#d7b7a8;color:#493b35;font-size:8px;font-weight:700}.face:nth-child(2){background:#c8c7aa}.face:nth-child(3){background:#dca6a0}.face:nth-child(4){background:#a9b4b1}
+.heroArt{position:relative;min-height:535px}.heroPhoto{position:absolute;inset:0 0 22px 30px;overflow:hidden;background:#ded0c3}.heroPhoto img{width:100%;height:100%;object-fit:cover}.wash{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(25,21,19,.52))}.caption{position:absolute;bottom:26px;left:28px;color:white}.caption small{display:block;margin-bottom:7px;color:#f5d3d1;font-size:9px;letter-spacing:.18em;text-transform:uppercase}.caption strong{font:24px var(--serif);font-weight:500}.float{position:absolute;left:0;bottom:76px;width:190px;padding:17px;background:var(--paper);box-shadow:0 12px 38px #251f1920}.float span{display:block;margin-bottom:8px;color:var(--muted);font-size:8px;letter-spacing:.14em;text-transform:uppercase}.float strong{display:block;font:19px/1.2 var(--serif)}.float i{display:block;width:30px;height:2px;margin-top:13px;background:var(--rose)}.seal{position:absolute;top:4px;right:-20px;width:84px;height:84px;display:grid;place-items:center;border:1px solid var(--rose);border-radius:50%;background:var(--cream);color:var(--rose);font:12px/1.2 var(--serif);text-align:center;transform:rotate(9deg)}
+.trust{border-block:1px solid var(--line);background:#fffefa70}.trustRow{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px}.trustLabel{color:var(--muted);font-size:8px;letter-spacing:.15em;text-transform:uppercase}.trustItem{font:16px var(--serif)}.trustItem i{color:var(--rose);font-style:normal}
+.section{padding:100px 0}.sectionHead{max-width:630px;margin-bottom:40px}.sectionHead h2{margin:14px 0 12px;font-size:clamp(38px,4.8vw,58px);line-height:1.07}.sectionHead p{max-width:480px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}.sectionTop{display:flex;align-items:end;justify-content:space-between;gap:25px}.textlink{display:inline-flex;gap:10px;align-items:center;padding-bottom:6px;border-bottom:1px solid var(--rose);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{position:relative;min-height:365px;overflow:hidden;background:#d9cbbf;color:white}.card img{position:absolute;width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover img{transform:scale(1.05)}.card:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(24,22,20,.78))}.cardCopy{position:absolute;z-index:1;right:22px;bottom:22px;left:22px}.cardCopy small{color:#f3c4c4;font-size:8px;letter-spacing:.15em;text-transform:uppercase}.cardCopy h3{margin:8px 0;font:28px var(--serif)}.cardCopy p{margin:0 0 14px;color:#ffffffcf;font-size:10px;line-height:1.6}.circleArrow{width:30px;height:30px;border:1px solid #ffffffaa;border-radius:50%;display:grid;place-items:center}
+.feature{display:grid;grid-template-columns:1fr 1fr;min-height:490px;background:#eee8de}.featureImage{position:relative;min-height:420px;overflow:hidden}.featureImage img{position:absolute;width:100%;height:100%;object-fit:cover}.featureCopy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(32px,6vw,74px)}.featureCopy h2{margin:16px 0;font-size:clamp(38px,4.4vw,54px);line-height:1.06}.featureCopy p{max-width:420px;color:#68655e;font-size:12px;line-height:1.8}.featureList{display:grid;gap:11px;margin:12px 0 24px;padding:0;list-style:none;font-size:10px}.featureList li:before{content:"✳";margin-right:10px;color:var(--rose)}
+.dark{background:var(--ink);color:white}.dark .eyebrow{color:var(--pink)}.dark .sectionHead p{color:#b7b4ad}.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff2b}.step{min-height:210px;padding:25px 25px 20px 0}.step+.step{padding-left:25px;border-left:1px solid #ffffff2b}.num{color:var(--pink);font:25px var(--serif)}.step h3{margin:22px 0 9px;font:22px var(--serif)}.step p{max-width:290px;color:#b7b4ad;font-size:11px;line-height:1.8}
+.quote{display:grid;grid-template-columns:.82fr 1.18fr;align-items:center;gap:65px}.quoteImage{height:390px;background:#d7c7ba}.quoteImage img{width:100%;height:100%;object-fit:cover}.quoteCopy blockquote{margin:14px 0 22px;font:clamp(28px,3.5vw,43px)/1.25 var(--serif);letter-spacing:-.035em}.stars{color:var(--rose);letter-spacing:.18em;font-size:12px}.author{color:var(--muted);font-size:10px;line-height:1.7}.author strong{display:block;color:var(--ink);font-size:11px}
+.contact{padding:0 0 90px}.contactCard{display:grid;grid-template-columns:1fr .94fr;background:var(--pink)}.contactCopy{display:flex;flex-direction:column;justify-content:center;padding:clamp(35px,7vw,74px)}.contactCopy .eyebrow{color:#553d3a}.contactCopy h2{max-width:470px;margin:16px 0;font-size:clamp(40px,4.8vw,58px);line-height:1.05}.contactCopy p{max-width:400px;color:#573f3c;font-size:12px;line-height:1.8}.form{padding:clamp(28px,5vw,54px);background:var(--paper)}.formTitle{margin-bottom:20px;font:23px var(--serif)}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{color:#5d5a54;font-size:8px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.field input,.field select,.field textarea{width:100%;min-height:43px;padding:11px;border:1px solid var(--line);border-radius:0;background:#fff;font-size:11px}.field textarea{min-height:73px;resize:vertical}.form .btn{width:100%;margin-top:15px}.formNote{margin:10px 0 0;color:var(--muted);font-size:9px;line-height:1.5;text-align:center}
+footer{padding:48px 0 22px;background:var(--ink);color:white}.footerTop{display:flex;justify-content:space-between;gap:35px;padding-bottom:38px}.footerNote{max-width:245px;margin-top:15px;color:#aaa7a0;font-size:10px;line-height:1.7}.footerLinks{display:flex;gap:65px}.footerCol strong{display:block;margin-bottom:13px;color:var(--pink);font-size:8px;letter-spacing:.17em;text-transform:uppercase}.footerCol a{display:block;margin:9px 0;color:#d4d1ca;font-size:10px}.footerBottom{display:flex;justify-content:space-between;gap:15px;padding-top:16px;border-top:1px solid #ffffff24;color:#96938d;font-size:8px;letter-spacing:.05em}
+.toast{position:fixed;z-index:20;right:20px;bottom:20px;max-width:calc(100vw - 40px);padding:15px 18px;background:var(--ink);color:white;box-shadow:0 10px 35px #0003;font-size:11px;line-height:1.6;opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.links{gap:18px}.nav>.btn{display:none}.heroGrid{gap:32px}.heroArt{min-height:450px}.card{min-height:310px}.quote{gap:38px}}
+@media(max-width:680px){.wrap{width:calc(100% - 38px)}.announce{font-size:8px}.nav{height:68px}.toggle{display:grid;place-items:center;margin-left:auto}.links{position:absolute;top:68px;left:0;right:0;display:none;align-items:stretch;gap:0;padding:8px 19px 18px;border-bottom:1px solid var(--line);background:var(--cream)}.links.open{display:flex;flex-direction:column}.links a{padding:13px 4px;border-bottom:1px solid var(--line)}.hero{padding:42px 0 48px}.heroGrid{grid-template-columns:1fr;gap:30px}h1{font-size:clamp(47px,14vw,68px)}.copy{font-size:12px}.heroArt{min-height:370px;margin:0 7px 0 4px}.heroPhoto{inset:0 0 16px 16px}.float{bottom:42px;width:156px;padding:14px}.float strong{font-size:16px}.seal{right:-8px;top:-12px;width:70px;height:70px;font-size:10px}.trustRow{min-height:auto;justify-content:center;flex-wrap:wrap;padding:19px 0;gap:13px 20px}.trustLabel{width:100%;text-align:center}.trustItem{font-size:13px}.section{padding:72px 0}.sectionTop{align-items:start;flex-direction:column;gap:0}.cards{grid-template-columns:1fr}.card{min-height:340px}.feature{grid-template-columns:1fr}.featureImage{min-height:300px}.featureCopy{padding:31px 24px 38px}.steps{grid-template-columns:1fr}.step,.step+.step{min-height:auto;padding:21px 0;border-left:0;border-bottom:1px solid #ffffff2b}.step h3{margin:12px 0 7px}.quote{grid-template-columns:1fr;gap:28px}.quoteImage{height:300px}.contact{padding-bottom:65px}.contactCard{grid-template-columns:1fr}.contactCopy{padding:36px 24px}.form{padding:26px 20px}.formGrid{grid-template-columns:1fr}.field.full{grid-column:auto}.footerTop{flex-direction:column}.footerLinks{width:100%;justify-content:space-between;gap:18px}.footerBottom{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <div class="wrap navrow">
-      <a class="wordmark" href="#" aria-label="714 Creations home"><span class="mark">714</span><span>CREATIONS<small>GIFTS THAT STAY</small></span></a>
-      <nav class="navlinks" aria-label="Main navigation">
-        <a href="#occasions">Corporate</a><a href="#custom">Custom</a><a href="#how">How it works</a>
-        <a class="btn black" href="https://714-creations.myshopify.com/">Visit the shop</a>
-      </nav>
+<div class="announce">Thoughtful gifting for teams, clients &amp; <b>every reason to celebrate</b></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="714 Creations home"><span class="mark">714</span><span><span class="brandname">Creations</span><span class="tag">Gifts that stay</span></span></a>
+    <nav class="links" id="nav" aria-label="Main navigation"><a href="#occasions">Shop by occasion</a><a href="#experience">The 714 moment</a><a href="#how">How it works</a><a href="#about">Our approach</a></nav>
+    <a class="btn" href="#start">Start a gift project <span class="arrow">↗</span></a>
+    <button class="toggle" id="toggle" aria-label="Open navigation" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="hero"><div class="wrap heroGrid">
+    <div><div class="eyebrow">A little more thoughtful</div><h1>Gifts that say <em>“we thought of you.”</em></h1>
+      <p class="copy">Custom gifts and beautifully considered kits for the people who make your business—and your life—better.</p>
+      <div class="actions"><a class="btn" href="#start">Make it a 714 moment <span class="arrow">↗</span></a><a class="btn alt" href="#occasions">Explore gifting</a></div>
+      <div class="socialproof"><span class="faces" aria-hidden="true"><i class="face">J</i><i class="face">M</i><i class="face">A</i><i class="face">+</i></span><span>Small details. Big “they get me” energy.</span></div>
     </div>
-  </header>
-  <main id="main">
-    <section class="hero dark">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="label pink">Custom &amp; corporate gifting</p>
-          <h1>Gifts people <span class="pink">actually</span> keep.</h1>
-          <p>Branded clothing and accessories for onboarding, holidays, events and every milestone in between.</p>
-          <ol class="steps"><li>Tell us the occasion</li><li>Approve your mockup</li><li>We make it and deliver</li></ol>
-          <div><a class="btn" href="#start">Make it a 714 moment</a></div>
-        </div>
-        <div class="hero-visual" role="img" aria-label="A bold black gift box with a 714 Creations pink seal">
-          <div class="gift"><div class="gift-inner"><div class="gift-stamp">714</div><strong>A little<br>something<br>that lasts.</strong><span>Made for your moment</span></div></div>
-        </div>
-      </div>
-    </section>
-    <section id="occasions" class="section">
-      <div class="wrap"><p class="label muted">Made for the moments that matter</p><h2 style="margin-top:12px">What are you gifting for?</h2>
-        <div class="occasions">
-          <a class="occasion" href="https://714-creations.myshopify.com/"><b>Onboarding</b><span>Welcome kits, ready when your new hires are →</span></a>
-          <a class="occasion" href="https://714-creations.myshopify.com/"><b>Holidays</b><span>Thoughtful gifts, planned ahead →</span></a>
-          <a class="occasion" href="https://714-creations.myshopify.com/"><b>Events</b><span>Staff tees, giveaways and booth gear →</span></a>
-          <a class="occasion" href="https://714-creations.myshopify.com/"><b>Anniversaries</b><span>Milestone pieces people are proud to wear →</span></a>
-          <a class="occasion" href="https://714-creations.myshopify.com/"><b>Client thank-yous</b><span>Co-branded gifts that earn a place on the desk →</span></a>
-          <a class="occasion" href="https://714-creations.myshopify.com/"><b>Personal milestones</b><span>Birthdays, weddings and reunions →</span></a>
-        </div>
-      </div>
-    </section>
-    <section id="how" class="section blush">
-      <div class="wrap"><p class="label muted">Simple from the start</p><h2 style="margin-top:12px">Three steps. No surprises.</h2>
-        <ol class="how">
-          <li><h3>Tell us the occasion</h3><p>Share the occasion, how many and by when. Send your logo if it’s handy; we’ll ask if we need it.</p></li>
-          <li><h3>Approve your mockup</h3><p>See your logo on the piece, with a clear price. Nothing is made until you approve.</p></li>
-          <li><h3>We make it and deliver</h3><p>Two updates: in production and shipped, with dates, not adjectives.</p></li>
-        </ol>
-      </div>
-    </section>
-    <section class="section">
-      <div class="wrap split">
-        <div class="split-copy"><p class="label muted">The 714 moment</p><h2>The gift is yours. The unboxing is ours.</h2>
-          <p>Every order is thoughtfully packed in a matte black box with blush tissue and a note, so opening it feels like part of the gift.</p>
-        </div>
-        <div class="box-art" role="img" aria-label="A keepsake gift box with a blush note inside">
-          <div class="box-art-inner"><span class="top">A 714 moment</span><span class="big">Made<br>to mean<br>more.</span><span class="foot">A good gift keeps showing up.</span></div>
-        </div>
-      </div>
-    </section>
-    <section class="section blush">
-      <div class="wrap split">
-        <div class="split-copy"><p class="label muted">Ready when you are</p><h2>They keep it. We remember it.</h2>
-          <p>After your first order, we can keep your logo, colors, sizes and delivery details handy. Next time, getting started is easy.</p>
-          <a class="link" href="https://714-creations.myshopify.com/">Explore the shop →</a>
-        </div>
-        <div class="record" aria-label="Details that make reordering simple">
-          <div class="record-row"><strong>Your logo</strong><span>READY TO GO ✓</span></div>
-          <div class="record-row"><strong>Your colors</strong><span>READY TO GO ✓</span></div>
-          <div class="record-row"><strong>Sizes that fit</strong><span>READY TO GO ✓</span></div>
-          <div class="record-row"><strong>Delivery details</strong><span>READY TO GO ✓</span></div>
-        </div>
-      </div>
-    </section>
-    <section class="section dark">
-      <div class="wrap"><p class="label pink">A little planning goes a long way</p><h2 style="margin-top:12px">Every occasion, sorted.</h2>
-        <p class="muted" style="margin-top:14px">Tell us your dates once. We’ll reach out six to eight weeks before each one.</p>
-        <div class="year" role="img" aria-label="We reach out in October for November and December holiday delivery">
-          <span class="month">Jan</span><span class="month">Feb</span><span class="month">Mar</span><span class="month">Apr</span><span class="month">May</span><span class="month">Jun</span><span class="month">Jul</span><span class="month">Aug</span><span class="month">Sep</span><span class="month reach">Oct</span><span class="month deliver">Nov</span><span class="month deliver">Dec</span>
-        </div>
-        <p class="legend"><span class="pink">■</span> We reach out &nbsp;&nbsp; <span>□</span> Holiday delivery</p>
-        <ul class="rhythm">
-          <li><strong>Events:</strong> Eight weeks before your date.</li><li><strong>Client thank-yous:</strong> Six weeks before you give.</li><li><strong>Holidays:</strong> Early October for November–December delivery.</li>
-        </ul>
-      </div>
-    </section>
-    <section id="custom" class="section">
-      <div class="wrap split">
-        <div class="split-copy"><p class="label muted">For your people, your way</p><h2>Small runs. Same care.</h2>
-          <p>Birthdays, weddings, reunions. If it matters to you, we’ll make it properly.</p>
-        </div>
-        <div id="start" class="cta-band"><div><h2>Ready to make it memorable?</h2><p>Explore the collection and find the right start for your occasion.</p></div><a class="btn black" href="https://714-creations.myshopify.com/">Visit our shop →</a></div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="wrap footer-row"><a class="wordmark" href="#" style="color:white"><span class="mark">714</span><span>CREATIONS<small>GIFTS THAT STAY</small></span></a><span>Custom gifts. Thoughtfully made.</span><div class="footer-links"><a href="#occasions">Occasions</a><a href="#how">How it works</a><a href="https://714-creations.myshopify.com/">Shop</a></div></div></footer>
+    <div class="heroArt"><div class="heroPhoto"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A thoughtfully wrapped gift in soft blush and cream tones"><div class="wash"></div><div class="caption"><small>Made for your moment</small><strong>The joy is in the details.</strong></div></div><div class="float"><span>Curated with care</span><strong>From the first hello to the final bow.</strong><i></i></div><div class="seal">A gift<br>that feels<br>like you</div></div>
+  </div></section>
+  <div class="trust"><div class="wrap trustRow"><span class="trustLabel">A good fit for</span><span class="trustItem">New beginnings <i>✳</i></span><span class="trustItem">Big thank-yous <i>✳</i></span><span class="trustItem">Little celebrations <i>✳</i></span><span class="trustItem">The everyday <i>✳</i></span></div></div>
+  <section class="section" id="occasions"><div class="wrap">
+    <div class="sectionTop"><div class="sectionHead"><div class="eyebrow">The right gift, right on time</div><h2>What are we celebrating?</h2><p>From the first day to the best day, we make it easy to give something worth keeping.</p></div><a class="textlink" href="#start">Find your occasion <span>↗</span></a></div>
+    <div class="cards">
+      <a class="card" href="#start"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Friends gathered around a table celebrating together"><div class="cardCopy"><small>For your people</small><h3>Team moments</h3><p>Welcome kits, team milestones and the just-because moments.</p><span class="circleArrow">↗</span></div></a>
+      <a class="card" href="#start"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A colorful present ready to be opened"><div class="cardCopy"><small>For the people who choose you</small><h3>Client thank-yous</h3><p>Warm, memorable gifts that make a lasting impression.</p><span class="circleArrow">↗</span></div></a>
+      <a class="card" href="#start"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Flowers and a beautifully set celebration table"><div class="cardCopy"><small>For the moments that matter</small><h3>Life celebrations</h3><p>Birthdays, weddings, reunions and all the good stuff.</p><span class="circleArrow">↗</span></div></a>
+    </div>
+  </div></section>
+  <section class="wrap" id="experience"><div class="feature"><div class="featureImage"><img src="https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Beautifully wrapped gifts with carefully chosen details"></div><div class="featureCopy"><div class="eyebrow">The 714 moment</div><h2>It’s not just what’s inside.</h2><p>A little anticipation. A note with your words. Packaging that feels special before the ribbon even comes off. That’s the part they remember.</p><ul class="featureList"><li>Thoughtful, useful gifts people actually keep</li><li>Custom details that feel personal to your brand</li><li>Carefully packed and ready to make someone’s day</li></ul><a class="textlink" href="#start">See what we can create <span>↗</span></a></div></div></section>
+  <section class="section dark" id="how"><div class="wrap"><div class="sectionHead"><div class="eyebrow">Simple from the start</div><h2>Three steps.<br>No guesswork.</h2><p>You tell us the moment. We’ll help make the gift—and all the little details—feel just right.</p></div><div class="steps">
+    <article class="step"><span class="num">01</span><h3>Tell us the occasion</h3><p>Share who it’s for, how many you need and when it should arrive. We’ll take it from there.</p></article>
+    <article class="step"><span class="num">02</span><h3>Make it yours</h3><p>We’ll work together on the right items, colors and custom touches for your moment.</p></article>
+    <article class="step"><span class="num">03</span><h3>Give something good</h3><p>Approve your plan, and we’ll get everything made, packed and on its way.</p></article>
+  </div></div></section>
+  <section class="section" id="about"><div class="wrap quote"><div class="quoteImage"><img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A warm personal moment shared over a thoughtful gift"></div><div class="quoteCopy"><div class="eyebrow">Thoughtful looks good on you</div><div style="color:var(--rose);font:60px/.8 var(--serif)">“</div><div class="stars" aria-label="Five out of five stars">★★★★★</div><blockquote>The best gifts make people feel seen. We’re here to help you make more of those.</blockquote><p class="author"><strong>The 714 Creations approach</strong>Personal touches, practical help and a little extra care.</p></div></div></section>
+  <section class="contact" id="start"><div class="wrap contactCard"><div class="contactCopy"><div class="eyebrow">Ready when you are</div><h2>Let’s make someone’s day.</h2><p>Tell us a little about your idea. We’ll help you find a thoughtful way to bring it to life.</p></div>
+    <div class="form">
+      <div class="formTitle">Find a gift worth giving</div>
+      <p style="color:#68655e;font-size:13px;line-height:1.8;margin-bottom:24px">Browse the collection for a thoughtful place to start. For custom or corporate gifting, visit the shop and tell us about your occasion.</p>
+      <a class="btn" href="https://714-creations.myshopify.com/">Visit the 714 shop <span class="arrow">↗</span></a>
+      <p class="formNote">Custom gifts, team kits and thoughtful details—made for your moment.</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><div class="footerTop"><div><a class="brand" href="#"><span class="mark">714</span><span><span class="brandname">Creations</span><span class="tag">Gifts that stay</span></span></a><p class="footerNote">Thoughtful gifts for the people who make life and business better.</p></div><div class="footerLinks"><div class="footerCol"><strong>Explore</strong><a href="#occasions">Shop by occasion</a><a href="#experience">The 714 moment</a><a href="#how">How it works</a></div><div class="footerCol"><strong>Say hello</strong><a href="#start">Start a gift project</a><a href="https://714-creations.myshopify.com/">Visit the shop</a></div></div></div><div class="footerBottom"><span>© 2025 714 Creations. Made with care.</span><span>Small details. Big feelings.</span></div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const toggle=document.getElementById("toggle"),nav=document.getElementById("nav");
+toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.setAttribute("aria-label",open?"Close navigation":"Open navigation")});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false")}));
+</script>
 </body>
 </html>
+
